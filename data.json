@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28 14:59 UTC",
+  "generated": "2026-11-29 14:59 UTC",
   "companies": [
     {
       "sym": "NVDA",
@@ -128,8 +128,8 @@
       "sym": "ARM",
       "name": "Arm Holdings PLC",
       "wave": "ai",
-      "price": 171.55,
-      "ttm_pe": 197.18,
+      "price": 171.57,
+      "ttm_pe": 197.21,
       "industry": "Semiconductor IP",
       "quarters": [
         {
@@ -415,8 +415,8 @@
       "sym": "2222.SR",
       "name": "Saudi Aramco",
       "wave": "energy",
-      "price": 26.38,
-      "ttm_pe": 14.18,
+      "price": 26.48,
+      "ttm_pe": 14.24,
       "industry": "Oil & Gas",
       "quarters": [
         {
@@ -918,7 +918,7 @@
       "name": "Rheinmetall AG",
       "wave": "defense",
       "price": 791.1,
-      "ttm_pe": 26.94,
+      "ttm_pe": 27.84,
       "industry": "Defense",
       "quarters": [
         {
