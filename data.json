@@ -1,415 +1,105 @@
 {
-  "generated": "2026-12-07 18:21 UTC",
+  "generated": "2026-12-08 17:36 UTC",
   "companies": [
     {
       "sym": "NVDA",
       "name": "NVIDIA Corporation",
       "wave": "ai",
-      "price": 130.0,
-      "ttm_pe": 13.96,
+      "price": 130.39,
+      "ttm_pe": 14.01,
       "industry": "Semiconductors",
-      "quarters": [
-        {
-          "label": "Q4 2026",
-          "revenue": null,
-          "eps": 9.31,
-          "yoy": 65
-        },
-        {
-          "label": "Q3 2026",
-          "revenue": 96.22,
-          "eps": 2.46,
-          "yoy": 106
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 81.61,
-          "eps": 2.39,
-          "yoy": 65
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 68.13,
-          "eps": 1.76,
-          "yoy": 65
-        }
-      ],
-      "spark": [
-        46.7,
-        57.0,
-        68.1,
-        81.6,
-        96.2
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "TSM",
       "name": "Taiwan Semiconductor",
       "wave": "ai",
-      "price": 342.09,
-      "ttm_pe": 22.17,
+      "price": 340.61,
+      "ttm_pe": 22.07,
       "industry": "Foundry",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 1494.24,
-          "eps": 147.13,
-          "yoy": 51
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 1270.38,
-          "eps": 136.23,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 1134.1,
-          "eps": 110.38,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 1046.09,
-          "eps": 93.61,
-          "yoy": 32
-        }
-      ],
-      "spark": [
-        989.9,
-        1046.1,
-        1134.1,
-        1270.4,
-        1494.2
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "ASML",
       "name": "ASML Holding NV",
       "wave": "ai",
-      "price": 1329.98,
-      "ttm_pe": 32.73,
+      "price": 1333.68,
+      "ttm_pe": 32.82,
       "industry": "Semiconductor Equip.",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 11.66,
-          "eps": 12.93,
-          "yoy": 55
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 9.33,
-          "eps": 7.58,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 8.77,
-          "eps": 7.15,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 9.72,
-          "eps": 7.34,
-          "yoy": 16
-        }
-      ],
-      "spark": [
-        7.5,
-        9.7,
-        8.8,
-        9.3,
-        11.7
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "ARM",
       "name": "Arm Holdings PLC",
       "wave": "ai",
-      "price": 154.22,
-      "ttm_pe": 177.26,
+      "price": 150.75,
+      "ttm_pe": 173.28,
       "industry": "Semiconductor IP",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 1.44,
-          "eps": 0.12,
-          "yoy": 27
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 1.29,
-          "eps": 0.25,
-          "yoy": 23
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 1.49,
-          "eps": 0.29,
-          "yoy": 23
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 1.24,
-          "eps": 0.21,
-          "yoy": 24
-        }
-      ],
-      "spark": [
-        1.1,
-        1.2,
-        1.5,
-        1.3,
-        1.4
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "MSFT",
       "name": "Microsoft Corporation",
       "wave": "ai",
-      "price": 452.68,
-      "ttm_pe": 23.63,
+      "price": 471.38,
+      "ttm_pe": 24.6,
       "industry": "Cloud/Software",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 92.28,
-          "eps": 4.92,
-          "yoy": 19
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 90.01,
-          "eps": 4.81,
-          "yoy": 18
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 82.89,
-          "eps": 4.27,
-          "yoy": 18
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 81.27,
-          "eps": 5.16,
-          "yoy": 15
-        }
-      ],
-      "spark": [
-        77.7,
-        81.3,
-        82.9,
-        90.0,
-        92.3
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "GOOGL",
       "name": "Alphabet Inc.",
       "wave": "ai",
-      "price": 289.53,
-      "ttm_pe": 15.12,
+      "price": 286.31,
+      "ttm_pe": 14.95,
       "industry": "Internet Services",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 127.58,
-          "eps": 2.14,
-          "yoy": 25
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 119.8,
-          "eps": 9.11,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 109.9,
-          "eps": 5.11,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 113.83,
-          "eps": 2.82,
-          "yoy": 15
-        }
-      ],
-      "spark": [
-        102.3,
-        113.8,
-        109.9,
-        119.8,
-        127.6
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "META",
       "name": "Meta Platforms",
       "wave": "ai",
-      "price": 654.79,
-      "ttm_pe": 21.6,
+      "price": 663.49,
+      "ttm_pe": 21.89,
       "industry": "Social Media",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 64.6,
-          "eps": 3.83,
-          "yoy": 26
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 60.8,
-          "eps": 6.18,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 56.31,
-          "eps": 10.44,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 59.89,
-          "eps": 8.88,
-          "yoy": 22
-        }
-      ],
-      "spark": [
-        51.2,
-        59.9,
-        56.3,
-        60.8,
-        64.6
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "AMZN",
       "name": "Amazon.com Inc.",
       "wave": "ai",
-      "price": 255.22,
-      "ttm_pe": 20.63,
+      "price": 259.47,
+      "ttm_pe": 20.98,
       "industry": "Cloud/E-commerce",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 201.94,
-          "eps": 1.89,
-          "yoy": 12
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": null,
-          "eps": null,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 181.52,
-          "eps": 2.78,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 213.39,
-          "eps": 1.95,
-          "yoy": 12
-        }
-      ],
-      "spark": [
-        167.7,
-        180.2,
-        213.4,
-        181.5,
-        201.9
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "AVGO",
       "name": "Broadcom Inc.",
       "wave": "ai",
-      "price": 309.39,
-      "ttm_pe": 37.5,
+      "price": 306.77,
+      "ttm_pe": 37.18,
       "industry": "Semiconductors",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 29.59,
-          "eps": 2.68,
-          "yoy": 86
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 22.19,
-          "eps": 1.91,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 19.31,
-          "eps": 1.5,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 18.02,
-          "eps": 1.74,
-          "yoy": 24
-        }
-      ],
-      "spark": [
-        16.0,
-        18.0,
-        19.3,
-        22.2,
-        29.6
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "PLTR",
       "name": "Palantir Technologies",
       "wave": "ai",
-      "price": 177.31,
-      "ttm_pe": 119.0,
+      "price": 184.41,
+      "ttm_pe": 123.77,
       "industry": "Data Analytics",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 2.31,
-          "eps": 0.44,
-          "yoy": 96
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 1.94,
-          "eps": 0.41,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 1.63,
-          "eps": 0.34,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 1.41,
-          "eps": 0.24,
-          "yoy": 56
-        }
-      ],
-      "spark": [
-        1.2,
-        1.4,
-        1.6,
-        1.9,
-        2.3
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "2222.SR",
@@ -418,87 +108,25 @@
       "price": 26.78,
       "ttm_pe": 14.4,
       "industry": "Oil & Gas",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 526.84,
-          "eps": 1.86,
-          "yoy": null
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 521.8,
-          "eps": null,
-          "yoy": 28
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 467.24,
-          "eps": null,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 416.29,
-          "eps": null,
-          "yoy": -7
-        }
-      ],
-      "spark": [
-        407.1,
-        416.3,
-        467.2,
-        521.8,
-        526.8
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "CEG",
       "name": "Constellation Energy",
       "wave": "energy",
-      "price": 240.06,
-      "ttm_pe": 19.3,
+      "price": 239.09,
+      "ttm_pe": 19.22,
       "industry": "Nuclear Power",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 9.55,
-          "eps": 5.18,
-          "yoy": 45
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 7.5,
-          "eps": 1.43,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 11.12,
-          "eps": 4.49,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 6.07,
-          "eps": 1.38,
-          "yoy": 8
-        }
-      ],
-      "spark": [
-        6.6,
-        6.1,
-        11.1,
-        7.5,
-        9.6
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "RIO",
       "name": "Rio Tinto Group",
       "wave": "energy",
-      "price": 80.01,
-      "ttm_pe": 10.84,
+      "price": 79.58,
+      "ttm_pe": 10.78,
       "industry": "Mining",
       "quarters": [],
       "spark": []
@@ -507,616 +135,151 @@
       "sym": "DE",
       "name": "Deere & Company",
       "wave": "energy",
-      "price": 660.92,
-      "ttm_pe": 36.82,
+      "price": 650.86,
+      "ttm_pe": 36.26,
       "industry": "Machinery",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 12.35,
-          "eps": 5.09,
-          "yoy": 5
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 13.09,
-          "eps": 6.55,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 9.34,
-          "eps": 2.42,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 12.09,
-          "eps": 3.93,
-          "yoy": -12
-        }
-      ],
-      "spark": [
-        11.8,
-        12.1,
-        9.3,
-        13.1,
-        12.4
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "NVO",
       "name": "Novo Nordisk A/S",
       "wave": "bio",
-      "price": 40.94,
+      "price": 40.93,
       "ttm_pe": 10.34,
       "industry": "Pharmaceuticals",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 79.19,
-          "eps": 3.79,
-          "yoy": 6
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 78.49,
-          "eps": 4.73,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 96.82,
-          "eps": 10.91,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 79.14,
-          "eps": 6.04,
-          "yoy": 6
-        }
-      ],
-      "spark": [
-        75.0,
-        79.1,
-        96.8,
-        78.5,
-        79.2
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "LLY",
       "name": "Eli Lilly",
       "wave": "bio",
-      "price": 1426.01,
-      "ttm_pe": 46.28,
+      "price": 1431.52,
+      "ttm_pe": 46.46,
       "industry": "Pharmaceuticals",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 24.4,
-          "eps": 7.22,
-          "yoy": 39
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 22.97,
-          "eps": 7.94,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 19.8,
-          "eps": 8.26,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 19.29,
-          "eps": 7.39,
-          "yoy": 45
-        }
-      ],
-      "spark": [
-        17.6,
-        19.3,
-        19.8,
-        23.0,
-        24.4
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "CRSP",
       "name": "CRISPR Therapeutics",
       "wave": "bio",
-      "price": 45.46,
+      "price": 45.48,
       "ttm_pe": null,
       "industry": "Biotech",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 0.01,
-          "eps": -1.15,
-          "yoy": null
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 0.01,
-          "eps": -0.94,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 0.0,
-          "eps": -1.28,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 0.0,
-          "eps": -1.37,
-          "yoy": -100
-        }
-      ],
-      "spark": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "V",
       "name": "Visa Inc.",
       "wave": "markets",
-      "price": 434.09,
-      "ttm_pe": 35.23,
+      "price": 434.71,
+      "ttm_pe": 35.28,
       "industry": "Payments",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 12.14,
-          "eps": 2.96,
-          "yoy": 13
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 11.63,
-          "eps": 2.67,
-          "yoy": 15
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 11.23,
-          "eps": 2.94,
-          "yoy": 15
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 10.9,
-          "eps": 2.71,
-          "yoy": 11
-        }
-      ],
-      "spark": [
-        10.7,
-        10.9,
-        11.2,
-        11.6,
-        12.1
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "BLK",
       "name": "BlackRock Inc.",
       "wave": "markets",
-      "price": 1132.79,
-      "ttm_pe": 25.79,
+      "price": 1119.97,
+      "ttm_pe": 25.5,
       "industry": "Asset Management",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 7.75,
-          "eps": 10.09,
-          "yoy": 19
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 7.08,
-          "eps": 11.62,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 6.7,
-          "eps": 13.41,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 7.01,
-          "eps": 6.81,
-          "yoy": 19
-        }
-      ],
-      "spark": [
-        6.5,
-        7.0,
-        6.7,
-        7.1,
-        7.8
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "JPM",
       "name": "JPMorgan Chase",
       "wave": "markets",
-      "price": 314.9,
-      "ttm_pe": 13.21,
+      "price": 308.29,
+      "ttm_pe": 12.93,
       "industry": "Banking",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 50.17,
-          "eps": 5.7,
-          "yoy": 8
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 52.85,
-          "eps": 7.85,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 49.83,
-          "eps": 6.06,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 45.8,
-          "eps": 4.75,
-          "yoy": 7
-        }
-      ],
-      "spark": [
-        46.4,
-        45.8,
-        49.8,
-        52.9,
-        50.2
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "MELI",
       "name": "MercadoLibre Inc.",
       "wave": "markets",
-      "price": 1471.05,
-      "ttm_pe": 39.46,
+      "price": 1449.17,
+      "ttm_pe": 38.87,
       "industry": "E-commerce/Fintech",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 10.75,
-          "eps": 8.84,
-          "yoy": 45
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 10.17,
-          "eps": 9.19,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 8.85,
-          "eps": 8.23,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 8.76,
-          "eps": 11.03,
-          "yoy": 39
-        }
-      ],
-      "spark": [
-        7.4,
-        8.8,
-        8.8,
-        10.2,
-        10.8
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "RELIANCE.NS",
       "name": "Reliance Industries",
       "wave": "markets",
-      "price": 1339.0,
-      "ttm_pe": 22.07,
+      "price": 1327.1,
+      "ttm_pe": 21.87,
       "industry": "Conglomerate",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 3306.01,
-          "eps": 60.68,
-          "yoy": 10
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 3094.68,
-          "eps": null,
-          "yoy": 27
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 2940.59,
-          "eps": null,
-          "yoy": 10
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 2649.05,
-          "eps": null,
-          "yoy": 7
-        }
-      ],
-      "spark": [
-        2436.3,
-        2649.1,
-        2940.6,
-        3094.7,
-        3306.0
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "LMT",
       "name": "Lockheed Martin",
       "wave": "defense",
-      "price": 615.4,
-      "ttm_pe": 21.85,
+      "price": 620.61,
+      "ttm_pe": 22.04,
       "industry": "Defense",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 20.71,
-          "eps": 7.97,
-          "yoy": 11
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 20.06,
-          "eps": 7.94,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 18.02,
-          "eps": 6.44,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 20.32,
-          "eps": 5.8,
-          "yoy": 6
-        }
-      ],
-      "spark": [
-        18.6,
-        20.3,
-        18.0,
-        20.1,
-        20.7
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "RHM.DE",
       "name": "Rheinmetall AG",
       "wave": "defense",
-      "price": 778.1,
-      "ttm_pe": 27.38,
+      "price": 771.0,
+      "ttm_pe": 27.9,
       "industry": "Defense",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 3.15,
-          "eps": 28.42,
-          "yoy": 36
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 3.29,
-          "eps": null,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 1.94,
-          "eps": null,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 2.42,
-          "eps": null,
-          "yoy": 29
-        }
-      ],
-      "spark": [
-        2.3,
-        2.4,
-        1.9,
-        3.3,
-        3.1
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "CRWD",
       "name": "CrowdStrike Holdings",
       "wave": "defense",
-      "price": 247.02,
-      "ttm_pe": 2058.5,
+      "price": 262.61,
+      "ttm_pe": 2188.42,
       "industry": "Cybersecurity",
-      "quarters": [
-        {
-          "label": "Q4 2026",
-          "revenue": null,
-          "eps": 0.12,
-          "yoy": 22
-        },
-        {
-          "label": "Q3 2026",
-          "revenue": 1.47,
-          "eps": 0.01,
-          "yoy": 26
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 1.39,
-          "eps": 0.03,
-          "yoy": 22
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 1.31,
-          "eps": 0.06,
-          "yoy": 22
-        }
-      ],
-      "spark": [
-        1.2,
-        1.2,
-        1.3,
-        1.4,
-        1.5
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "TSLA",
       "name": "Tesla Inc.",
       "wave": "defense",
-      "price": 365.99,
-      "ttm_pe": 402.18,
+      "price": 356.14,
+      "ttm_pe": 391.36,
       "industry": "EV/Energy",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 28.05,
-          "eps": 0.22,
-          "yoy": 0
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 28.24,
-          "eps": 0.31,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 22.39,
-          "eps": 0.13,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 24.9,
-          "eps": 0.24,
-          "yoy": -3
-        }
-      ],
-      "spark": [
-        28.1,
-        24.9,
-        22.4,
-        28.2,
-        28.0
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "BYDDY",
       "name": "BYD Company",
       "wave": "defense",
-      "price": 7.16,
-      "ttm_pe": 14.32,
+      "price": 6.9,
+      "ttm_pe": 13.8,
       "industry": "EV/Battery",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 221.49,
-          "eps": 0.5,
-          "yoy": null
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 194.59,
-          "eps": null,
-          "yoy": -3
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 150.23,
-          "eps": 0.45,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 237.7,
-          "eps": null,
-          "yoy": 3
-        }
-      ],
-      "spark": [
-        200.9,
-        237.7,
-        150.2,
-        194.6,
-        221.5
-      ]
+      "quarters": [],
+      "spark": []
     },
     {
       "sym": "CAT",
       "name": "Caterpillar Inc.",
       "wave": "defense",
-      "price": 561.24,
-      "ttm_pe": 22.03,
+      "price": 558.53,
+      "ttm_pe": 21.92,
       "industry": "Heavy Equipment",
-      "quarters": [
-        {
-          "label": "Q3 2026",
-          "revenue": 20.68,
-          "eps": 7.13,
-          "yoy": 17
-        },
-        {
-          "label": "Q2 2026",
-          "revenue": 20.54,
-          "eps": 7.77,
-          "yoy": null
-        },
-        {
-          "label": "Q1 2026",
-          "revenue": 17.41,
-          "eps": 5.47,
-          "yoy": null
-        },
-        {
-          "label": "Q4 2025",
-          "revenue": 19.13,
-          "eps": 5.12,
-          "yoy": 4
-        }
-      ],
-      "spark": [
-        17.6,
-        19.1,
-        17.4,
-        20.5,
-        20.7
-      ]
+      "quarters": [],
+      "spark": []
     }
   ]
 }
