@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 22:48 UTC",
+  "generated": "2026-12-12 21:30 UTC",
   "companies": [
     {
       "sym": "NVDA",
@@ -66,7 +66,7 @@
       "name": "Meta Platforms",
       "wave": "ai",
       "price": 687.34,
-      "ttm_pe": 22.68,
+      "ttm_pe": 23.45,
       "industry": "Social Media",
       "quarters": [],
       "spark": []
@@ -265,8 +265,8 @@
       "sym": "BYDDY",
       "name": "BYD Company",
       "wave": "defense",
-      "price": 7.16,
-      "ttm_pe": 14.32,
+      "price": 7.15,
+      "ttm_pe": 14.3,
       "industry": "EV/Battery",
       "quarters": [],
       "spark": []
