@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12 21:30 UTC",
+  "generated": "2026-12-13 20:51 UTC",
   "companies": [
     {
       "sym": "NVDA",
@@ -66,7 +66,7 @@
       "name": "Meta Platforms",
       "wave": "ai",
       "price": 687.34,
-      "ttm_pe": 23.45,
+      "ttm_pe": 23.1,
       "industry": "Social Media",
       "quarters": [],
       "spark": []
@@ -96,7 +96,7 @@
       "name": "Palantir Technologies",
       "wave": "ai",
       "price": 179.83,
-      "ttm_pe": 120.69,
+      "ttm_pe": 118.31,
       "industry": "Data Analytics",
       "quarters": [],
       "spark": []
@@ -105,8 +105,8 @@
       "sym": "2222.SR",
       "name": "Saudi Aramco",
       "wave": "energy",
-      "price": 26.88,
-      "ttm_pe": 14.45,
+      "price": 26.68,
+      "ttm_pe": 14.34,
       "industry": "Oil & Gas",
       "quarters": [],
       "spark": []
@@ -136,7 +136,7 @@
       "name": "Deere & Company",
       "wave": "energy",
       "price": 629.22,
-      "ttm_pe": 35.05,
+      "ttm_pe": 35.51,
       "industry": "Machinery",
       "quarters": [],
       "spark": []
@@ -216,7 +216,7 @@
       "name": "Reliance Industries",
       "wave": "markets",
       "price": 1284.7,
-      "ttm_pe": 21.17,
+      "ttm_pe": 21.21,
       "industry": "Conglomerate",
       "quarters": [],
       "spark": []
