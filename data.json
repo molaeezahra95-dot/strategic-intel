@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 11:27 UTC",
+  "generated": "2026-12-20 11:35 UTC",
   "companies": [
     {
       "sym": "NVDA",
@@ -375,7 +375,7 @@
       "name": "Palantir Technologies",
       "wave": "ai",
       "price": 204.26,
-      "ttm_pe": 134.38,
+      "ttm_pe": 137.09,
       "industry": "Data Analytics",
       "quarters": [
         {
@@ -415,8 +415,8 @@
       "sym": "2222.SR",
       "name": "Saudi Aramco",
       "wave": "energy",
-      "price": 26.04,
-      "ttm_pe": 14.0,
+      "price": 26.22,
+      "ttm_pe": 14.1,
       "industry": "Oil & Gas",
       "quarters": [
         {
@@ -508,13 +508,13 @@
       "name": "Deere & Company",
       "wave": "energy",
       "price": 622.73,
-      "ttm_pe": 34.16,
+      "ttm_pe": 34.18,
       "industry": "Machinery",
       "quarters": [
         {
           "label": "Q4 2026",
           "revenue": 12.12,
-          "eps": 18.23,
+          "eps": 18.22,
           "yoy": -2
         },
         {
@@ -672,7 +672,7 @@
       "name": "Visa Inc.",
       "wave": "markets",
       "price": 428.21,
-      "ttm_pe": 34.76,
+      "ttm_pe": 34.39,
       "industry": "Payments",
       "quarters": [
         {
@@ -795,7 +795,7 @@
       "name": "MercadoLibre Inc.",
       "wave": "markets",
       "price": 1456.64,
-      "ttm_pe": 38.75,
+      "ttm_pe": 38.43,
       "industry": "E-commerce/Fintech",
       "quarters": [
         {
@@ -836,7 +836,7 @@
       "name": "Reliance Industries",
       "wave": "markets",
       "price": 1246.0,
-      "ttm_pe": 20.57,
+      "ttm_pe": 20.53,
       "industry": "Conglomerate",
       "quarters": [
         {
@@ -1000,7 +1000,7 @@
       "name": "Tesla Inc.",
       "wave": "defense",
       "price": 393.33,
-      "ttm_pe": 437.03,
+      "ttm_pe": 414.03,
       "industry": "EV/Energy",
       "quarters": [
         {
@@ -1041,7 +1041,7 @@
       "name": "BYD Company",
       "wave": "defense",
       "price": 7.0,
-      "ttm_pe": 14.0,
+      "ttm_pe": 14.29,
       "industry": "EV/Battery",
       "quarters": [
         {
