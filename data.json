@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 11:35 UTC",
+  "generated": "2026-12-21 14:08 UTC",
   "companies": [
     {
       "sym": "NVDA",
@@ -211,7 +211,7 @@
       "name": "Alphabet Inc.",
       "wave": "ai",
       "price": 282.49,
-      "ttm_pe": 14.75,
+      "ttm_pe": 14.61,
       "industry": "Internet Services",
       "quarters": [
         {
@@ -415,8 +415,8 @@
       "sym": "2222.SR",
       "name": "Saudi Aramco",
       "wave": "energy",
-      "price": 26.22,
-      "ttm_pe": 14.1,
+      "price": 26.24,
+      "ttm_pe": 14.11,
       "industry": "Oil & Gas",
       "quarters": [
         {
@@ -835,8 +835,8 @@
       "sym": "RELIANCE.NS",
       "name": "Reliance Industries",
       "wave": "markets",
-      "price": 1246.0,
-      "ttm_pe": 20.53,
+      "price": 1235.5,
+      "ttm_pe": 20.36,
       "industry": "Conglomerate",
       "quarters": [
         {
@@ -917,8 +917,8 @@
       "sym": "RHM.DE",
       "name": "Rheinmetall AG",
       "wave": "defense",
-      "price": 776.4,
-      "ttm_pe": 27.32,
+      "price": 785.4,
+      "ttm_pe": 27.64,
       "industry": "Defense",
       "quarters": [
         {
