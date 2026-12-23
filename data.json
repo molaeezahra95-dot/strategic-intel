@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-22 13:26 UTC",
+  "generated": "2026-12-23 13:02 UTC",
   "companies": [
     {
       "sym": "NVDA",
       "name": "NVIDIA Corporation",
       "wave": "ai",
-      "price": 141.44,
+      "price": 134.93,
       "ttm_pe": 15.19,
       "industry": "Semiconductors",
       "quarters": [
         {
           "label": "Q4 2026",
           "revenue": 115.84,
-          "eps": 9.31,
+          "eps": 8.88,
           "yoy": 103
         },
         {
@@ -46,7 +46,7 @@
       "sym": "TSM",
       "name": "Taiwan Semiconductor",
       "wave": "ai",
-      "price": 358.04,
+      "price": 347.09,
       "ttm_pe": 23.2,
       "industry": "Foundry",
       "quarters": [
@@ -87,8 +87,8 @@
       "sym": "ASML",
       "name": "ASML Holding NV",
       "wave": "ai",
-      "price": 1408.56,
-      "ttm_pe": 34.76,
+      "price": 1350.0,
+      "ttm_pe": 33.32,
       "industry": "Semiconductor Equip.",
       "quarters": [
         {
@@ -128,8 +128,8 @@
       "sym": "ARM",
       "name": "Arm Holdings PLC",
       "wave": "ai",
-      "price": 197.2,
-      "ttm_pe": 226.67,
+      "price": 187.13,
+      "ttm_pe": 215.09,
       "industry": "Semiconductor IP",
       "quarters": [
         {
@@ -169,8 +169,8 @@
       "sym": "MSFT",
       "name": "Microsoft Corporation",
       "wave": "ai",
-      "price": 458.76,
-      "ttm_pe": 23.94,
+      "price": 458.91,
+      "ttm_pe": 23.95,
       "industry": "Cloud/Software",
       "quarters": [
         {
@@ -210,8 +210,8 @@
       "sym": "GOOGL",
       "name": "Alphabet Inc.",
       "wave": "ai",
-      "price": 290.16,
-      "ttm_pe": 15.01,
+      "price": 289.92,
+      "ttm_pe": 15.0,
       "industry": "Internet Services",
       "quarters": [
         {
@@ -251,8 +251,8 @@
       "sym": "META",
       "name": "Meta Platforms",
       "wave": "ai",
-      "price": 722.49,
-      "ttm_pe": 24.65,
+      "price": 732.04,
+      "ttm_pe": 24.98,
       "industry": "Social Media",
       "quarters": [
         {
@@ -292,8 +292,8 @@
       "sym": "AMZN",
       "name": "Amazon.com Inc.",
       "wave": "ai",
-      "price": 269.62,
-      "ttm_pe": 21.8,
+      "price": 272.83,
+      "ttm_pe": 22.06,
       "industry": "Cloud/E-commerce",
       "quarters": [
         {
@@ -333,8 +333,8 @@
       "sym": "AVGO",
       "name": "Broadcom Inc.",
       "wave": "ai",
-      "price": 399.79,
-      "ttm_pe": 42.94,
+      "price": 388.94,
+      "ttm_pe": 41.78,
       "industry": "Semiconductors",
       "quarters": [
         {
@@ -374,8 +374,8 @@
       "sym": "PLTR",
       "name": "Palantir Technologies",
       "wave": "ai",
-      "price": 207.04,
-      "ttm_pe": 136.21,
+      "price": 205.75,
+      "ttm_pe": 138.09,
       "industry": "Data Analytics",
       "quarters": [
         {
@@ -415,8 +415,8 @@
       "sym": "2222.SR",
       "name": "Saudi Aramco",
       "wave": "energy",
-      "price": 26.36,
-      "ttm_pe": 14.17,
+      "price": 26.3,
+      "ttm_pe": 14.14,
       "industry": "Oil & Gas",
       "quarters": [
         {
@@ -456,8 +456,8 @@
       "sym": "CEG",
       "name": "Constellation Energy",
       "wave": "energy",
-      "price": 280.73,
-      "ttm_pe": 22.57,
+      "price": 279.81,
+      "ttm_pe": 22.49,
       "industry": "Nuclear Power",
       "quarters": [
         {
@@ -497,8 +497,8 @@
       "sym": "RIO",
       "name": "Rio Tinto Group",
       "wave": "energy",
-      "price": 78.13,
-      "ttm_pe": 10.59,
+      "price": 77.56,
+      "ttm_pe": 10.58,
       "industry": "Mining",
       "quarters": [],
       "spark": []
@@ -507,8 +507,8 @@
       "sym": "DE",
       "name": "Deere & Company",
       "wave": "energy",
-      "price": 627.04,
-      "ttm_pe": 34.41,
+      "price": 630.77,
+      "ttm_pe": 34.62,
       "industry": "Machinery",
       "quarters": [
         {
@@ -548,8 +548,8 @@
       "sym": "NVO",
       "name": "Novo Nordisk A/S",
       "wave": "bio",
-      "price": 38.14,
-      "ttm_pe": 9.66,
+      "price": 38.77,
+      "ttm_pe": 9.82,
       "industry": "Pharmaceuticals",
       "quarters": [
         {
@@ -589,7 +589,7 @@
       "sym": "LLY",
       "name": "Eli Lilly",
       "wave": "bio",
-      "price": 1314.47,
+      "price": 1321.72,
       "ttm_pe": 42.66,
       "industry": "Pharmaceuticals",
       "quarters": [
@@ -630,7 +630,7 @@
       "sym": "CRSP",
       "name": "CRISPR Therapeutics",
       "wave": "bio",
-      "price": 40.99,
+      "price": 39.24,
       "ttm_pe": null,
       "industry": "Biotech",
       "quarters": [
@@ -671,8 +671,8 @@
       "sym": "V",
       "name": "Visa Inc.",
       "wave": "markets",
-      "price": 432.7,
-      "ttm_pe": 35.12,
+      "price": 438.72,
+      "ttm_pe": 35.24,
       "industry": "Payments",
       "quarters": [
         {
@@ -712,7 +712,7 @@
       "sym": "BLK",
       "name": "BlackRock Inc.",
       "wave": "markets",
-      "price": 1117.8,
+      "price": 1118.57,
       "ttm_pe": 25.45,
       "industry": "Asset Management",
       "quarters": [
@@ -753,7 +753,7 @@
       "sym": "JPM",
       "name": "JPMorgan Chase",
       "wave": "markets",
-      "price": 305.93,
+      "price": 307.5,
       "ttm_pe": 12.83,
       "industry": "Banking",
       "quarters": [
@@ -794,8 +794,8 @@
       "sym": "MELI",
       "name": "MercadoLibre Inc.",
       "wave": "markets",
-      "price": 1488.75,
-      "ttm_pe": 39.6,
+      "price": 1508.9,
+      "ttm_pe": 39.81,
       "industry": "E-commerce/Fintech",
       "quarters": [
         {
@@ -836,7 +836,7 @@
       "name": "Reliance Industries",
       "wave": "markets",
       "price": 1235.0,
-      "ttm_pe": 20.39,
+      "ttm_pe": 20.35,
       "industry": "Conglomerate",
       "quarters": [
         {
@@ -876,8 +876,8 @@
       "sym": "LMT",
       "name": "Lockheed Martin",
       "wave": "defense",
-      "price": 609.81,
-      "ttm_pe": 21.66,
+      "price": 614.74,
+      "ttm_pe": 21.65,
       "industry": "Defense",
       "quarters": [
         {
@@ -917,8 +917,8 @@
       "sym": "RHM.DE",
       "name": "Rheinmetall AG",
       "wave": "defense",
-      "price": 794.9,
-      "ttm_pe": 27.97,
+      "price": 812.2,
+      "ttm_pe": 28.58,
       "industry": "Defense",
       "quarters": [
         {
@@ -958,8 +958,8 @@
       "sym": "CRWD",
       "name": "CrowdStrike Holdings",
       "wave": "defense",
-      "price": 256.12,
-      "ttm_pe": 2134.33,
+      "price": 253.46,
+      "ttm_pe": 2112.17,
       "industry": "Cybersecurity",
       "quarters": [
         {
@@ -999,8 +999,8 @@
       "sym": "TSLA",
       "name": "Tesla Inc.",
       "wave": "defense",
-      "price": 391.54,
-      "ttm_pe": 435.04,
+      "price": 392.16,
+      "ttm_pe": 412.8,
       "industry": "EV/Energy",
       "quarters": [
         {
@@ -1041,7 +1041,7 @@
       "name": "BYD Company",
       "wave": "defense",
       "price": 7.15,
-      "ttm_pe": 14.3,
+      "ttm_pe": 14.59,
       "industry": "EV/Battery",
       "quarters": [
         {
@@ -1081,7 +1081,7 @@
       "sym": "CAT",
       "name": "Caterpillar Inc.",
       "wave": "defense",
-      "price": 581.44,
+      "price": 574.32,
       "ttm_pe": 22.82,
       "industry": "Heavy Equipment",
       "quarters": [
