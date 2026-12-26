@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25 12:59 UTC",
+  "generated": "2026-12-26 12:22 UTC",
   "companies": [
     {
       "sym": "NVDA",
@@ -88,7 +88,7 @@
       "name": "ASML Holding NV",
       "wave": "ai",
       "price": 1344.54,
-      "ttm_pe": 33.45,
+      "ttm_pe": 33.08,
       "industry": "Semiconductor Equip.",
       "quarters": [
         {
@@ -211,7 +211,7 @@
       "name": "Alphabet Inc.",
       "wave": "ai",
       "price": 292.91,
-      "ttm_pe": 15.15,
+      "ttm_pe": 15.3,
       "industry": "Internet Services",
       "quarters": [
         {
@@ -293,7 +293,7 @@
       "name": "Amazon.com Inc.",
       "wave": "ai",
       "price": 274.21,
-      "ttm_pe": 22.2,
+      "ttm_pe": 22.17,
       "industry": "Cloud/E-commerce",
       "quarters": [
         {
