@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 12:22 UTC",
+  "generated": "2026-12-27 12:37 UTC",
   "companies": [
     {
       "sym": "NVDA",
@@ -415,8 +415,8 @@
       "sym": "2222.SR",
       "name": "Saudi Aramco",
       "wave": "energy",
-      "price": 26.28,
-      "ttm_pe": 14.13,
+      "price": 26.08,
+      "ttm_pe": 14.02,
       "industry": "Oil & Gas",
       "quarters": [
         {
@@ -508,13 +508,13 @@
       "name": "Deere & Company",
       "wave": "energy",
       "price": 641.24,
-      "ttm_pe": 35.19,
+      "ttm_pe": 35.72,
       "industry": "Machinery",
       "quarters": [
         {
           "label": "Q4 2026",
           "revenue": 12.12,
-          "eps": 18.22,
+          "eps": 17.95,
           "yoy": -2
         },
         {
